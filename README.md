@@ -13,6 +13,13 @@ https://harold-rss.github.io/my-email-signature/
 | `index.html` | The signature (inline styles, table layout for email-client compatibility) |
 | `logo.png` | Company logo, served from GitHub Pages |
 
+## Raw HTML links
+
+Paste the HTML from these into the signature editor (they show the merged `main` version):
+
+- Harold: https://raw.githubusercontent.com/harold-rss/my-email-signature/main/index.html
+- Jolize: https://raw.githubusercontent.com/harold-rss/my-email-signature/main/jolize.html
+
 ## How to use
 
 1. Open the live preview link above in your browser.
